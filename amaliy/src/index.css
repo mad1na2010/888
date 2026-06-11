@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Agar shundan keyin ham xato chiqsa, fayl yuqorisiga buni qo'shib ko'ring: */
+@config "./tailwind.config.js";
+
+body {
+  @apply bg-slate-50 text-slate-900; /* @apply ishlatsangiz ham tushunadi */
+}
